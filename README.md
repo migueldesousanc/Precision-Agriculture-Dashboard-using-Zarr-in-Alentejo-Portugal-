@@ -62,4 +62,4 @@ Built on a **Cloud-Native** architecture to stream data without local downloads:
 ---
 
 ## Author
-**Miguel de Sousa Correia** *Geospatial Data Scientist | Precision Agronomy*
+**Miguel de Sousa Correia** *GIS | Earth Observation | Geologist*
