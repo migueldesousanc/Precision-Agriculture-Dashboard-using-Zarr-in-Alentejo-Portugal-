@@ -52,7 +52,7 @@ Built on a **Cloud-Native** architecture to stream data without local downloads:
 
 ## How to Run
 
-1.  **Clone the Repository:
+1.  **Clone the Repository:**
 2.  **Install Dependencies**
 3.  **Define Your Field:**
     Edit the `AOI_BBOX` coordinates in the Jupyter Notebook to analyze any field in the world.
