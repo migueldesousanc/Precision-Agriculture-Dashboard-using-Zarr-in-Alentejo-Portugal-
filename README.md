@@ -53,7 +53,7 @@ Built on a **Cloud-Native** architecture to stream data without local downloads:
 ## How to Run
 
 1.  **Clone the Repository:** ```bash
-    git clone [https://github.com/your-username/Precision-Ag-Zarr-Alentejo.git](https://github.com/your-username/Precision-Ag-Zarr-Alentejo.git)
+    git clone [[https://github.com/your-username/Precision-Ag-Zarr-Alentejo.git](https://github.com/your-username/Precision-Ag-Zarr-Alentejo.git)](https://github.com/migueldesousanc/Precision-Agriculture-Dashboard-using-Zarr-in-Alentejo-Portugal-/blob/main/Project5.ipynb]
     ```
 2.  **Install Dependencies:**
     ```bash
