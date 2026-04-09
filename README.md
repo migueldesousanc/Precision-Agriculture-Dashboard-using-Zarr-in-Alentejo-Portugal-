@@ -52,13 +52,8 @@ Built on a **Cloud-Native** architecture to stream data without local downloads:
 
 ## How to Run
 
-1.  **Clone the Repository:** ```bash
-    git clone [[https://github.com/your-username/Precision-Ag-Zarr-Alentejo.git](https://github.com/your-username/Precision-Ag-Zarr-Alentejo.git)](https://github.com/migueldesousanc/Precision-Agriculture-Dashboard-using-Zarr-in-Alentejo-Portugal-/blob/main/Project5.ipynb]
-    ```
-2.  **Install Dependencies:**
-    ```bash
-    pip install xarray rioxarray stackstac geopandas pystac-client matplotlib
-    ```
+1.  **Clone the Repository:
+2.  **Install Dependencies**
 3.  **Define Your Field:**
     Edit the `AOI_BBOX` coordinates in the Jupyter Notebook to analyze any field in the world.
 4.  **Execute:**
@@ -67,4 +62,4 @@ Built on a **Cloud-Native** architecture to stream data without local downloads:
 ---
 
 ## Author
-**Miguel Correia** *Geospatial Data Scientist | Precision Agronomy*
+**Miguel de Sousa Correia** *Geospatial Data Scientist | Precision Agronomy*
